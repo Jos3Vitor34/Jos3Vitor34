@@ -55,7 +55,7 @@ Hoje meu foco é **engenharia backend em nível de produção no Google Cloud**:
 
 <a href="https://github.com/Jos3Vitor34/quantis-cloud/actions/workflows/ci.yml"><img src="https://github.com/Jos3Vitor34/quantis-cloud/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI" /></a>
 <a href="https://github.com/Jos3Vitor34/quantis-cloud/actions/workflows/cd.yml"><img src="https://github.com/Jos3Vitor34/quantis-cloud/actions/workflows/cd.yml/badge.svg?branch=main" alt="CD" /></a>
-<img src="https://img.shields.io/badge/testes-2.544%20passando-2EA043" alt="2.544 testes passando" />
+<img src="https://img.shields.io/badge/testes-4.200%2B%20passando-2EA043" alt="4.200+ testes passando" />
 <img src="https://img.shields.io/badge/licen%C3%A7a-Apache%202.0-blue" alt="Apache 2.0" />
 
 </div>
@@ -66,8 +66,8 @@ O Quantis Cloud audita planilhas financeiras (CSV / XLSX) e lotes de transaçõe
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Jos3Vitor34/quantis-cloud"><img src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/02-spreadsheet-audit.png" alt="Área de auditoria de planilhas" /></a></td>
-    <td width="50%"><a href="https://github.com/Jos3Vitor34/quantis-cloud"><img src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/04-benford-analysis.png" alt="Análise da Lei de Benford" /></a></td>
+    <td width="50%"><a href="https://github.com/Jos3Vitor34/quantis-cloud"><img src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/02-spreadsheet-audit-pt.png" alt="Área de auditoria de planilhas" /></a></td>
+    <td width="50%"><a href="https://github.com/Jos3Vitor34/quantis-cloud"><img src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/03-benford-analysis-pt.png" alt="Análise da Lei de Benford" /></a></td>
   </tr>
   <tr>
     <td align="center"><sub>Área de auditoria de planilhas</sub></td>
@@ -78,11 +78,11 @@ O Quantis Cloud audita planilhas financeiras (CSV / XLSX) e lotes de transaçõe
 | | Destaque de engenharia |
 | :---: | :--- |
 | 🛡️ | **Numeric Consistency Guard**: cada número da narrativa da IA é conferido com os resultados determinísticos; um único valor não verificado faz o sistema voltar ao relatório do motor de regras |
-| 🧮 | **Motor estatístico**: Lei de Benford (χ²), Tukey IQR, Z-score modificado, detecção de duplicidades e regras de fracionamento com pandas e NumPy |
+| 🧮 | **Motor estatístico**: Lei de Benford (χ²), Tukey IQR, Z-score modificado, detecção de duplicidades e regras de fracionamento com NumPy |
 | 🔐 | **Segurança**: neutralização de injeção de fórmulas CSV/Excel, Argon2id, JWTs de curta duração, refresh tokens rotativos e isolamento entre tenants |
 | ☁️ | **GCP serverless**: Cloud Run (escala a zero), Cloud Tasks, Cloud Storage, Secret Manager e Vertex AI, projetado para custar **menos de US$ 10/mês** |
 | 🔑 | **CD sem chaves**: GitHub Actions + Workload Identity Federation, migrations, revisões candidatas e smoke checks antes de liberar o tráfego |
-| ✅ | **2.196 testes de backend + 348 de frontend** com PostgreSQL 16 real, mypy strict, Ruff, ESLint e especificação OpenAPI contract-first |
+| ✅ | **Mais de 3.500 testes de backend e 650 de frontend** com PostgreSQL 16 real, mypy strict, Ruff, ESLint e especificação OpenAPI contract-first |
 
 <p>
   <img src="https://img.shields.io/badge/Python%203.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -272,8 +272,6 @@ O Quantis Cloud audita planilhas financeiras (CSV / XLSX) e lotes de transaçõe
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Jos3Vitor34&theme=github-dark-blue&hide_border=true&border_radius=10&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
-  <br /><br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jos3Vitor34&theme=github-compact&hide_border=true&area=true&radius=10" alt="Gráfico de contribuições" />
 </div>
 
 ---

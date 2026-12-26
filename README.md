@@ -54,7 +54,7 @@ Today I'm focused on **production-grade backend engineering on Google Cloud**: a
 
 <a href="https://github.com/Jos3Vitor34/quantis-cloud/actions/workflows/ci.yml"><img src="https://github.com/Jos3Vitor34/quantis-cloud/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI" /></a>
 <a href="https://github.com/Jos3Vitor34/quantis-cloud/actions/workflows/cd.yml"><img src="https://github.com/Jos3Vitor34/quantis-cloud/actions/workflows/cd.yml/badge.svg?branch=main" alt="CD" /></a>
-<img src="https://img.shields.io/badge/tests-2%2C544%20passing-2EA043" alt="2,544 tests passing" />
+<img src="https://img.shields.io/badge/tests-4%2C200%2B%20passing-2EA043" alt="4,200+ tests passing" />
 <img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="Apache 2.0" />
 
 </div>
@@ -65,8 +65,8 @@ Quantis Cloud audits financial spreadsheets (CSV / XLSX) and transaction batches
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Jos3Vitor34/quantis-cloud"><img src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/02-spreadsheet-audit.png" alt="Spreadsheet audit workspace" /></a></td>
-    <td width="50%"><a href="https://github.com/Jos3Vitor34/quantis-cloud"><img src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/04-benford-analysis.png" alt="Benford's Law analysis" /></a></td>
+    <td width="50%"><a href="https://github.com/Jos3Vitor34/quantis-cloud"><img src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/02-spreadsheet-audit-en.png" alt="Spreadsheet audit workspace" /></a></td>
+    <td width="50%"><a href="https://github.com/Jos3Vitor34/quantis-cloud"><img src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/03-benford-analysis-en.png" alt="Benford's Law analysis" /></a></td>
   </tr>
   <tr>
     <td align="center"><sub>Spreadsheet audit workspace</sub></td>
@@ -77,11 +77,11 @@ Quantis Cloud audits financial spreadsheets (CSV / XLSX) and transaction batches
 | | Engineering highlight |
 | :---: | :--- |
 | 🛡️ | **Numeric Consistency Guard**: every numeral in the AI narrative is checked against deterministic results; one unverified figure falls back to the rules-engine report |
-| 🧮 | **Statistical engine**: Benford's Law (χ²), Tukey IQR, Modified Z-score, duplicate detection and threshold-splitting rules with pandas & NumPy |
+| 🧮 | **Statistical engine**: Benford's Law (χ²), Tukey IQR, Modified Z-score, duplicate detection and threshold-splitting rules with NumPy |
 | 🔐 | **Security**: CSV/Excel formula-injection neutralization, Argon2id, short-lived JWTs, rotating refresh tokens and tenant isolation |
 | ☁️ | **Serverless GCP**: Cloud Run (scale-to-zero), Cloud Tasks, Cloud Storage, Secret Manager and Vertex AI, designed to run for **under $10/month** |
 | 🔑 | **Keyless CD**: GitHub Actions + Workload Identity Federation, migrations, candidate revisions and smoke checks before shifting traffic |
-| ✅ | **2,196 backend + 348 frontend tests** against real PostgreSQL 16, strict mypy, Ruff, ESLint and a contract-first OpenAPI spec |
+| ✅ | **3,500+ backend and 650+ frontend tests** against real PostgreSQL 16, strict mypy, Ruff, ESLint and a contract-first OpenAPI spec |
 
 <p>
   <img src="https://img.shields.io/badge/Python%203.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -271,8 +271,6 @@ Quantis Cloud audits financial spreadsheets (CSV / XLSX) and transaction batches
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Jos3Vitor34&theme=github-dark-blue&hide_border=true&border_radius=10" alt="GitHub streak" />
-  <br /><br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jos3Vitor34&theme=github-compact&hide_border=true&area=true&radius=10" alt="Contribution graph" />
 </div>
 
 ---
