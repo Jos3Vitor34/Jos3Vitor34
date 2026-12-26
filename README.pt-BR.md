@@ -78,7 +78,7 @@ O Quantis Cloud audita planilhas financeiras (CSV / XLSX) e lotes de transaçõe
 | | Destaque de engenharia |
 | :---: | :--- |
 | 🛡️ | **Numeric Consistency Guard**: cada número da narrativa da IA é conferido com os resultados determinísticos; um único valor não verificado faz o sistema voltar ao relatório do motor de regras |
-| 🧮 | **Motor estatístico**: Lei de Benford (χ²), Tukey IQR, Z-score modificado, detecção de duplicidades e regras de fracionamento com pandas e NumPy |
+| 🧮 | **Motor estatístico**: Lei de Benford (χ²), Tukey IQR, Z-score modificado, detecção de duplicidades e regras de fracionamento com NumPy |
 | 🔐 | **Segurança**: neutralização de injeção de fórmulas CSV/Excel, Argon2id, JWTs de curta duração, refresh tokens rotativos e isolamento entre tenants |
 | ☁️ | **GCP serverless**: Cloud Run (escala a zero), Cloud Tasks, Cloud Storage, Secret Manager e Vertex AI, projetado para custar **menos de US$ 10/mês** |
 | 🔑 | **CD sem chaves**: GitHub Actions + Workload Identity Federation, migrations, revisões candidatas e smoke checks antes de liberar o tráfego |

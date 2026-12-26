@@ -77,7 +77,7 @@ Quantis Cloud audits financial spreadsheets (CSV / XLSX) and transaction batches
 | | Engineering highlight |
 | :---: | :--- |
 | 🛡️ | **Numeric Consistency Guard**: every numeral in the AI narrative is checked against deterministic results; one unverified figure falls back to the rules-engine report |
-| 🧮 | **Statistical engine**: Benford's Law (χ²), Tukey IQR, Modified Z-score, duplicate detection and threshold-splitting rules with pandas & NumPy |
+| 🧮 | **Statistical engine**: Benford's Law (χ²), Tukey IQR, Modified Z-score, duplicate detection and threshold-splitting rules with NumPy |
 | 🔐 | **Security**: CSV/Excel formula-injection neutralization, Argon2id, short-lived JWTs, rotating refresh tokens and tenant isolation |
 | ☁️ | **Serverless GCP**: Cloud Run (scale-to-zero), Cloud Tasks, Cloud Storage, Secret Manager and Vertex AI, designed to run for **under $10/month** |
 | 🔑 | **Keyless CD**: GitHub Actions + Workload Identity Federation, migrations, candidate revisions and smoke checks before shifting traffic |
