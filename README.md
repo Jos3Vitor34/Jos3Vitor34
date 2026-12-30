@@ -8,12 +8,12 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:0B3D91,100:1F6FEB&height=200&section=header&text=Jos%C3%A9%20Vitor%20Ferreira&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Backend%20Developer%20%7C%20Python%2C%20Go%20%26amp%3B%20Cloud%20%28GCP%20%C2%B7%20K8s%29&descSize=18&descAlignY=58" alt="José Vitor Ferreira: Backend Developer | Python, Go &amp; Cloud (GCP · K8s)" />
 
 <a href="https://github.com/Jos3Vitor34">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Building+APIs+and+services+with+Python+%26+Go;Shipping+serverless+apps+on+Google+Cloud;Scaling+workloads+on+Kubernetes;Open+to+Junior+Developer+roles" alt="Building APIs and services with Python and Go. Shipping serverless apps on Google Cloud. Scaling workloads on Kubernetes. Open to Junior Developer roles." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Building+APIs+and+services+with+Python+%26+Go;Shipping+serverless+apps+on+Google+Cloud;Scaling+workloads+on+Kubernetes" alt="Building APIs and services with Python and Go. Shipping serverless apps on Google Cloud. Scaling workloads on Kubernetes." />
 </a>
 
 <br />
 
-<a href="https://www.linkedin.com/in/jose-vitor-ferreira/"><img src="https://img.shields.io/badge/Open%20to-Junior%20Developer%20roles-2EA043?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Junior Developer roles" /></a>
+<a href="https://www.linkedin.com/in/jose-vitor-ferreira/"><img src="https://img.shields.io/badge/Open%20to-Backend%20%26%20Cloud%20roles-2EA043?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Backend &amp; Cloud roles" /></a>
 <img src="https://img.shields.io/badge/Ponta%20Grossa%2C%20PR-Brazil-0B3D91?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ponta Grossa, PR, Brazil" />
 
 </div>

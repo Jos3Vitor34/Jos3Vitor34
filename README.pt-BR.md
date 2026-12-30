@@ -8,12 +8,12 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:0B3D91,100:1F6FEB&height=200&section=header&text=Jos%C3%A9%20Vitor%20Ferreira&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvedor%20Backend%20%7C%20Python%2C%20Go%20%26amp%3B%20Cloud%20%28GCP%20%C2%B7%20K8s%29&descSize=18&descAlignY=58" alt="José Vitor Ferreira: Desenvolvedor Backend | Python, Go &amp; Cloud (GCP · K8s)" />
 
 <a href="https://github.com/Jos3Vitor34">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Criando+APIs+e+servi%C3%A7os+com+Python+e+Go;Publicando+apps+serverless+no+Google+Cloud;Escalando+aplica%C3%A7%C3%B5es+no+Kubernetes;Aberto+a+vagas+de+Dev+J%C3%BAnior" alt="Criando APIs e serviços com Python e Go. Publicando apps serverless no Google Cloud. Escalando aplicações no Kubernetes. Aberto a vagas de Dev Júnior." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Criando+APIs+e+servi%C3%A7os+com+Python+e+Go;Publicando+apps+serverless+no+Google+Cloud;Escalando+aplica%C3%A7%C3%B5es+no+Kubernetes" alt="Criando APIs e serviços com Python e Go. Publicando apps serverless no Google Cloud. Escalando aplicações no Kubernetes." />
 </a>
 
 <br />
 
-<a href="https://www.linkedin.com/in/jose-vitor-ferreira/"><img src="https://img.shields.io/badge/Aberto%20a-vagas%20de%20Dev%20J%C3%BAnior-2EA043?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Aberto a vagas de Dev Júnior" /></a>
+<a href="https://www.linkedin.com/in/jose-vitor-ferreira/"><img src="https://img.shields.io/badge/Aberto%20a-vagas%20de%20Backend%20e%20Cloud-2EA043?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Aberto a vagas de Backend e Cloud" /></a>
 <img src="https://img.shields.io/badge/Ponta%20Grossa%2C%20PR-Brasil-0B3D91?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ponta Grossa, PR, Brasil" />
 
 </div>
