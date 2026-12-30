@@ -57,22 +57,15 @@ I spent **1.5 years as a Junior Developer** shipping WhatsApp automations, integ
 
 Audits financial spreadsheets and payment batches for duplicates, outliers, split payments and hidden formulas. **Every number is computed, never generated.**
 
-<table>
-<tr>
-<td width="50%" valign="middle">
-<a href="https://quantis-web-1025217367368.us-central1.run.app/"><img width="100%" src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/demo-tour.gif" alt="Tour of the Quantis Cloud demo: landing page, audit summary, Benford's Law chart and findings table" /></a>
-<p align="center"><sub>A tour of the live demo</sub></p>
-</td>
-<td width="50%" valign="middle">
+<p align="center">
+  <a href="https://quantis-web-1025217367368.us-central1.run.app/"><img width="720" src="https://raw.githubusercontent.com/Jos3Vitor34/quantis-cloud/main/docs/screenshots/demo-tour.gif" alt="Tour of the Quantis Cloud demo: landing page, audit summary, Benford's Law chart and findings table" /></a><br />
+  <sub>A tour of the live demo</sub>
+</p>
 
 - **Guarded AI**: a Python engine does the math and Gemini only writes the summary. If it cites a figure the engine didn't compute, the rules-engine report is used instead
 - **Statistics**: Benford's Law, Tukey IQR, modified Z-scores and duplicate detection
 - **Security**: formula-injection neutralization, Argon2id, rotating refresh tokens and tenant isolation
 - **Tested**: 3,500+ backend and 650+ frontend tests, against a real PostgreSQL database
-
-</td>
-</tr>
-</table>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -102,23 +95,16 @@ Audits financial spreadsheets and payment batches for duplicates, outliers, spli
 
 Tracks game prices across **Steam, GOG and Epic Games**, spots real deals and sends them to Discord and Telegram. Event-driven and serverless, for **under US$ 10 a month**.
 
-<table>
-<tr>
-<td width="50%" valign="middle">
-<a href="https://github.com/Jos3Vitor34/spawn-ops"><img width="100%" src="https://raw.githubusercontent.com/Jos3Vitor34/spawn-ops/main/docs/assets/discord-alert.png" alt="SpawnOps deal alerts for Red Dead Redemption 2 and Cyberpunk 2077 in Discord" /></a>
-<p align="center"><sub>Real deal alerts in Discord</sub></p>
-</td>
-<td width="50%" valign="middle">
+<p align="center">
+  <a href="https://github.com/Jos3Vitor34/spawn-ops"><img width="420" src="https://raw.githubusercontent.com/Jos3Vitor34/spawn-ops/main/docs/assets/discord-alert.png" alt="SpawnOps deal alerts for Red Dead Redemption 2 and Cyberpunk 2077 in Discord" /></a><br />
+  <sub>Real deal alerts in Discord</sub>
+</p>
 
 - **Event-driven**: a Go collector publishes prices to Pub/Sub and a FastAPI service consumes them, with a dead-letter topic for failed messages
 - **Idempotent**: a unique event ID in PostgreSQL absorbs redeliveries, so the same alert is never sent twice
 - **Exact money**: integer cents end to end, and currencies are never mixed
 - **Infrastructure as code**: Terraform for the cloud resources, alerts and dashboard, with keyless deploys from GitHub Actions
 - **Quality gates**: at least 85% coverage in Go and Python, enforced in CI
-
-</td>
-</tr>
-</table>
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
@@ -147,23 +133,16 @@ Tracks game prices across **Steam, GOG and Epic Games**, spots real deals and se
 
 An NFL season simulator in concurrent Go that gives Kubernetes **real work to scale**, with autoscaling, canary releases and monitoring under measured load.
 
-<table>
-<tr>
-<td width="50%" valign="middle">
-<a href="https://github.com/Jos3Vitor34/blitz-k8s"><img width="100%" src="https://raw.githubusercontent.com/Jos3Vitor34/blitz-k8s/main/docs/images/autoscaling.gif" alt="Grafana during a load test: pods go from 1 to 5, p95 latency drops and the pods go back to 1" /></a>
-<p align="center"><sub>A real load test on a local cluster, sped up</sub></p>
-</td>
-<td width="50%" valign="middle">
+<p align="center">
+  <a href="https://github.com/Jos3Vitor34/blitz-k8s"><img width="720" src="https://raw.githubusercontent.com/Jos3Vitor34/blitz-k8s/main/docs/images/autoscaling.gif" alt="Grafana during a load test: pods go from 1 to 5, p95 latency drops and the pods go back to 1" /></a><br />
+  <sub>A real load test on a local cluster, sped up</sub>
+</p>
 
 - **Autoscaling**: from 1 to 5 pods in about a minute, with p95 latency down from 2.2 s to 25 ms
 - **Canary 90/10**: traffic split measured over 3,015 requests, with 0 errors
 - **Fast Go core**: about 1 µs per simulated season, with 0 memory allocations
 - **Hardened image**: Distroless, non-root and under 15 MB
 - **Reproducible**: the whole demo runs on a laptop with Kind, at no cloud cost
-
-</td>
-</tr>
-</table>
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
@@ -190,10 +169,12 @@ An NFL season simulator in concurrent Go that gives Kubernetes **real work to sc
       <sub>📅 June 2024 – January 2026</sub>
       <br /><br />
       <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+      <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white" alt="Make" />
       <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPk9wZW5BSTwvdGl0bGU%2BPHBhdGggZD0iTTIyLjI4MTkgOS44MjExYTUuOTg0NyA1Ljk4NDcgMCAwIDAtLjUxNTctNC45MTA4IDYuMDQ2MiA2LjA0NjIgMCAwIDAtNi41MDk4LTIuOUE2LjA2NTEgNi4wNjUxIDAgMCAwIDQuOTgwNyA0LjE4MThhNS45ODQ3IDUuOTg0NyAwIDAgMC0zLjk5NzcgMi45IDYuMDQ2MiA2LjA0NjIgMCAwIDAgLjc0MjcgNy4wOTY2IDUuOTggNS45OCAwIDAgMCAuNTExIDQuOTEwNyA2LjA1MSA2LjA1MSAwIDAgMCA2LjUxNDYgMi45MDAxQTUuOTg0NyA1Ljk4NDcgMCAwIDAgMTMuMjU5OSAyNGE2LjA1NTcgNi4wNTU3IDAgMCAwIDUuNzcxOC00LjIwNTggNS45ODk0IDUuOTg5NCAwIDAgMCAzLjk5NzctMi45MDAxIDYuMDU1NyA2LjA1NTcgMCAwIDAtLjc0NzUtNy4wNzI5em0tOS4wMjIgMTIuNjA4MWE0LjQ3NTUgNC40NzU1IDAgMCAxLTIuODc2NC0xLjA0MDhsLjE0MTktLjA4MDQgNC43NzgzLTIuNzU4MmEuNzk0OC43OTQ4IDAgMCAwIC4zOTI3LS42ODEzdi02LjczNjlsMi4wMiAxLjE2ODZhLjA3MS4wNzEgMCAwIDEgLjAzOC4wNTJ2NS41ODI2YTQuNTA0IDQuNTA0IDAgMCAxLTQuNDk0NSA0LjQ5NDR6bS05LjY2MDctNC4xMjU0YTQuNDcwOCA0LjQ3MDggMCAwIDEtLjUzNDYtMy4wMTM3bC4xNDIuMDg1MiA0Ljc4MyAyLjc1ODJhLjc3MTIuNzcxMiAwIDAgMCAuNzgwNiAwbDUuODQyOC0zLjM2ODV2Mi4zMzI0YS4wODA0LjA4MDQgMCAwIDEtLjAzMzIuMDYxNUw5Ljc0IDE5Ljk1MDJhNC40OTkyIDQuNDk5MiAwIDAgMS02LjE0MDgtMS42NDY0ek0yLjM0MDggNy44OTU2YTQuNDg1IDQuNDg1IDAgMCAxIDIuMzY1NS0xLjk3MjhWMTEuNmEuNzY2NC43NjY0IDAgMCAwIC4zODc5LjY3NjVsNS44MTQ0IDMuMzU0My0yLjAyMDEgMS4xNjg1YS4wNzU3LjA3NTcgMCAwIDEtLjA3MSAwbC00LjgzMDMtMi43ODY1QTQuNTA0IDQuNTA0IDAgMCAxIDIuMzQwOCA3Ljg3MnptMTYuNTk2MyAzLjg1NThMMTMuMTAzOCA4LjM2NCAxNS4xMTkyIDcuMmEuMDc1Ny4wNzU3IDAgMCAxIC4wNzEgMGw0LjgzMDMgMi43OTEzYTQuNDk0NCA0LjQ5NDQgMCAwIDEtLjY3NjUgOC4xMDQydi01LjY3NzJhLjc5Ljc5IDAgMCAwLS40MDctLjY2N3ptMi4wMTA3LTMuMDIzMWwtLjE0Mi0uMDg1Mi00Ljc3MzUtMi43ODE4YS43NzU5Ljc3NTkgMCAwIDAtLjc4NTQgMEw5LjQwOSA5LjIyOTdWNi44OTc0YS4wNjYyLjA2NjIgMCAwIDEgLjAyODQtLjA2MTVsNC44MzAzLTIuNzg2NmE0LjQ5OTIgNC40OTkyIDAgMCAxIDYuNjgwMiA0LjY2ek04LjMwNjUgMTIuODYzbC0yLjAyLTEuMTYzOGEuMDgwNC4wODA0IDAgMCAxLS4wMzgtLjA1NjdWNi4wNzQyYTQuNDk5MiA0LjQ5OTIgMCAwIDEgNy4zNzU3LTMuNDUzN2wtLjE0Mi4wODA1TDguNzA0IDUuNDU5YS43OTQ4Ljc5NDggMCAwIDAtLjM5MjcuNjgxM3ptMS4wOTc2LTIuMzY1NGwyLjYwMi0xLjQ5OTggMi42MDY5IDEuNDk5OHYyLjk5OTRsLTIuNTk3NCAxLjQ5OTctMi42MDY3LTEuNDk5N1oiLz48L3N2Zz4%3D" alt="OpenAI" />
       <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs" />
       <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
       <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white" alt="Looker Studio" />
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJibGFjayIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPlBvd2VyIEJJPC90aXRsZT48cGF0aCBkPSJNMTAgMTJhMSAxIDAgMCAxIDEgMXYxMUg0YTEgMSAwIDAgMS0xLTFWMTNhMSAxIDAgMCAxIDEtMWg2Wm0tMi0uNVY3YTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjE3aC00LjVWMTNhMS41IDEuNSAwIDAgMC0xLjUtMS41SDhabTUtNlYxYTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjIyYTEgMSAwIDAgMS0xIDFoLTMuNVY3QTEuNSAxLjUgMCAwIDAgMTUgNS41aC0yWiIvPjwvc3ZnPg%3D%3D" alt="Power BI" />
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
     </td>
   </tr>
@@ -213,7 +194,7 @@ An NFL season simulator in concurrent Go that gives Kubernetes **real work to sc
 
 <table>
   <tr>
-    <td width="24%"><b>Backend</b></td>
+    <td width="24%"><b>Backend &amp; Data</b></td>
     <td>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
@@ -221,6 +202,8 @@ An NFL season simulator in concurrent Go that gives Kubernetes **real work to sc
       <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
       <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
       <img src="https://img.shields.io/badge/Alembic-6BAA3D?style=flat-square&logo=python&logoColor=white" alt="Alembic" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
       <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs" />
       <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
     </td>
@@ -249,14 +232,6 @@ An NFL season simulator in concurrent Go that gives Kubernetes **real work to sc
     </td>
   </tr>
   <tr>
-    <td width="24%"><b>Databases</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-    </td>
-  </tr>
-  <tr>
     <td width="24%"><b>Automation &amp; AI</b></td>
     <td>
       <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
@@ -265,24 +240,26 @@ An NFL season simulator in concurrent Go that gives Kubernetes **real work to sc
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
       <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
       <img src="https://img.shields.io/badge/WhatsApp%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp API" />
-      <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
     </td>
   </tr>
   <tr>
-    <td width="24%"><b>Testing &amp; Quality</b></td>
+    <td width="24%"><b>Testing &amp; Security</b></td>
     <td>
       <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
       <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPlBsYXl3cmlnaHQ8L3RpdGxlPjxwYXRoIGQ9Ik0yMy45OTYgNy40NjJjLS4wNTYuODM3LS4yNTcgMi4xMzUtLjcxNiAzLjg1LS45OTUgMy43MTUtNC4yNyAxMC44NzQtMTAuNDIgOS4yMjctNi4xNS0xLjY1LTUuNDA3LTkuNDg3LTQuNDEyLTEzLjIwMS40Ni0xLjcxNi45MzQtMi45NCAxLjMwNS0zLjY5NC40Mi0uODUzLjg0Ni0uMjg5IDEuODE1LjUyMy42ODQuNTczIDIuNDEgMS43OTEgNS4wMTEgMi40ODggMi42MDEuNjk3IDQuNzA2LjUwNiA1LjU4My4zNTIgMS4yNDUtLjIxOSAxLjg5Ny0uNDk0IDEuODM0LjQ1NVptLTkuODA3IDMuODYzcy0uMTI3LTEuODE5LTEuNzczLTIuMjg2Yy0xLjY0NC0uNDY3LTIuNjEzIDEuMDQtMi42MTMgMS4wNFptNC4wNTggNC41MzktNy43NjktMi4xNzJzLjQ0NiAyLjMwNiAzLjMzOCAzLjE1M2MyLjg2Mi44MzYgNC40My0uOTggNC40My0uOTgxWm0yLjcwMS0yLjUxcy0uMTMtMS44MTgtMS43NzMtMi4yODZjLTEuNjQ0LS40NjktMi42MTIgMS4wMzgtMi42MTIgMS4wMzhaTTguNTcgMTguMjNjLTQuNzQ5IDEuMjc5LTcuMjYxLTQuMjI0LTguMDIxLTcuMDhDLjE5NyA5LjgzMS4wNDQgOC44MzIuMDAzIDguMTg4Yy0uMDQ3LS43My40NTUtLjUyIDEuNDE1LS4zNTQuNjc3LjExOCAyLjMuMjYxIDQuMzA4LS4yOGExMS4yOCAxMS4yOCAwIDAgMCAyLjQxLS45NTZjLS4wNTguMTk3LS4xMTQuNC0uMTcuNjEtLjQzMyAxLjYxOC0uODI3IDQuMDU1LS42MzIgNi40MjYtMS45NzYuNzMyLTIuMjY3IDIuNDIzLTIuMjY3IDIuNDIzbDIuNTI0LS43MTVjLjIyNyAxLjAwMi42IDEuOTg3IDEuMTUgMi44MzhhNS45MTQgNS45MTQgMCAwIDEtLjE3MS4wNDlabS00LjE4OC02LjI5OGMxLjI2NS0uMzMzIDEuMzYzLTEuNjMxIDEuMzYzLTEuNjMxbC0zLjM3NC44ODhzLjc0NSAxLjA3NiAyLjAxLjc0M1oiLz48L3N2Zz4%3D" alt="Playwright" />
+      <img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6" />
       <img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" />
       <img src="https://img.shields.io/badge/mypy-2A6DB2?style=flat-square&logo=python&logoColor=white" alt="mypy" />
       <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" />
+      <img src="https://img.shields.io/badge/golangci--lint-00ADD8?style=flat-square&logo=go&logoColor=white" alt="golangci-lint" />
+      <img src="https://img.shields.io/badge/CodeQL-181717?style=flat-square&logo=github&logoColor=white" alt="CodeQL" />
+      <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white" alt="Trivy" />
     </td>
   </tr>
   <tr>
-    <td width="24%"><b>Data &amp; BI</b></td>
+    <td width="24%"><b>BI &amp; Dashboards</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJibGFjayIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPlBvd2VyIEJJPC90aXRsZT48cGF0aCBkPSJNMTAgMTJhMSAxIDAgMCAxIDEgMXYxMUg0YTEgMSAwIDAgMS0xLTFWMTNhMSAxIDAgMCAxIDEtMWg2Wm0tMi0uNVY3YTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjE3aC00LjVWMTNhMS41IDEuNSAwIDAgMC0xLjUtMS41SDhabTUtNlYxYTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjIyYTEgMSAwIDAgMS0xIDFoLTMuNVY3QTEuNSAxLjUgMCAwIDAgMTUgNS41aC0yWiIvPjwvc3ZnPg%3D%3D" alt="Power BI" />
       <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white" alt="Looker Studio" />
     </td>
@@ -294,7 +271,6 @@ An NFL season simulator in concurrent Go that gives Kubernetes **real work to sc
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
       <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
     </td>
   </tr>
 </table>
